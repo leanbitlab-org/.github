@@ -5,7 +5,12 @@ import json
 import urllib.request
 
 SOURCE_README_URL = "https://raw.githubusercontent.com/LeanBitLab/LeanBitLab/main/README.md"
+SOURCE_BADGES_URL = "https://raw.githubusercontent.com/LeanBitLab/LeanBitLab/main/badges/"
 LOCAL_FALLBACK_SOURCE = "/home/arjun/Projects/LeanBitLab/README.md"
+
+def absolute_badge_urls(content):
+    """The badge SVGs live only in the source repo, so its relative paths would break here."""
+    return content.replace('"./badges/', f'"{SOURCE_BADGES_URL}')
 
 def fetch_source_readme():
     """Fetch the README content from LeanBitLab repository."""
@@ -18,12 +23,12 @@ def fetch_source_readme():
         if token:
             req.add_header("Authorization", f"token {token}")
         with urllib.request.urlopen(req, timeout=10) as response:
-            return response.read().decode('utf-8')
+            return absolute_badge_urls(response.read().decode('utf-8'))
     except Exception as e:
         print(f"Warning: Could not fetch from remote URL ({e}). Checking local fallback...")
         if os.path.exists(LOCAL_FALLBACK_SOURCE):
             with open(LOCAL_FALLBACK_SOURCE, "r", encoding="utf-8") as f:
-                return f.read()
+                return absolute_badge_urls(f.read())
         raise RuntimeError("Failed to fetch source README from remote and local path not found.")
 
 def get_repos_info():

@@ -10,6 +10,8 @@
 
 <p align="center">
   <a href="https://leanbitlab.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeanBitLab/LeanBitLab/main/badges/website-dark.svg"><img src="https://raw.githubusercontent.com/LeanBitLab/LeanBitLab/main/badges/website-light.svg" alt="Official Website" height="38"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/leanbitlab-org#%EF%B8%8F-support-us"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeanBitLab/LeanBitLab/main/badges/sponsor-us-dark.svg"><img src="https://raw.githubusercontent.com/LeanBitLab/LeanBitLab/main/badges/sponsor-us-light.svg" alt="Sponsor Us" height="38"></picture></a>
 </p>
 
 More about us on the [LeanBitLab profile](https://github.com/LeanBitLab).

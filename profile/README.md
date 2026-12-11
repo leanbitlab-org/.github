@@ -206,6 +206,8 @@ Optional add-ons that keep the LeanType core lean. Install only the ones you nee
 
 ---
 
+<a id="support"></a>
+
 ## ❤️ Support Us
 
 Because our apps are 100% free with no paywalls, premium tiers, or ads, your support is what helps us maintain our current projects and develop new bloat-free experiences.

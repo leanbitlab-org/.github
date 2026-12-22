@@ -59,6 +59,13 @@ More about us on the [LeanBitLab profile](https://github.com/LeanBitLab).
         <a href="https://github.com/LeanBitLab/RdTube/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeanBitLab/LeanBitLab/main/badges/rdtube-dark.svg"><img src="https://raw.githubusercontent.com/LeanBitLab/LeanBitLab/main/badges/rdtube-light.svg" alt="RdTube stats"></picture></a>
       </td>
     </tr>
+    <tr>
+      <td><b><a href="https://github.com/LeanBitLab/LeanFiles">📁 LeanFiles</a></b></td>
+      <td>Offline file manager under 1.8 MB with dual pane, archives, built-in viewers and a storage analyzer</td>
+      <td>
+        <a href="https://github.com/LeanBitLab/LeanFiles/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeanBitLab/LeanBitLab/main/badges/leanfiles-dark.svg"><img src="https://raw.githubusercontent.com/LeanBitLab/LeanBitLab/main/badges/leanfiles-light.svg" alt="LeanFiles stats"></picture></a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
@@ -268,6 +275,30 @@ Thank you to our amazing sponsors!
   <strong>n****k</strong>
 </p>
 <!-- SPONSORS_LIST:END -->
+
+### 💙 Open Collective
+
+Thank you to our Open Collective backers!
+
+<!-- OC_LIST:START -->
+<p align="center">
+  <strong>Georg Engelmann</strong> &nbsp;&bull;&nbsp;
+  <strong>Zoki</strong> &nbsp;&bull;&nbsp;
+  <strong>Christian</strong> &nbsp;&bull;&nbsp;
+  <strong><a href="https://opencollective.com/danmichaelo">Dan Michael Heggø</a></strong> &nbsp;&bull;&nbsp;
+  <strong>Andrea</strong> &nbsp;&bull;&nbsp;
+  <strong>Andrew John Young</strong> &nbsp;&bull;&nbsp;
+  <strong><a href="https://opencollective.com/ben-collins-7dc48aa8">Ben Collins</a></strong> &nbsp;&bull;&nbsp;
+  <strong>Christoph</strong> &nbsp;&bull;&nbsp;
+  <strong><a href="https://opencollective.com/john-a4ec42ce">John</a></strong> &nbsp;&bull;&nbsp;
+  <strong>Micha</strong> &nbsp;&bull;&nbsp;
+  <strong>Raiden</strong> &nbsp;&bull;&nbsp;
+  <strong>Andrea D</strong> &nbsp;&bull;&nbsp;
+  <strong>James</strong> &nbsp;&bull;&nbsp;
+  <strong>Steven</strong> &nbsp;&bull;&nbsp;
+  <strong>+ 9 guests</strong>
+</p>
+<!-- OC_LIST:END -->
 
 ---
 
